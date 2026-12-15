@@ -1,27 +1,37 @@
 {
- "generated": "2026-11-30T19:40+00:00",
- "date": "2026-11-30",
+ "generated": "2026-12-15T02:02+00:00",
+ "date": "2026-12-15",
  "prompts": 82,
  "engines": [
   {
    "engine": "Perplexity",
-   "answers": 246,
-   "citations": 527,
-   "cited": 16.3,
-   "data_page": 13.4,
-   "share": 8.7,
-   "mentioned": 4.1,
-   "position": 1.7
+   "answers": 244,
+   "citations": 545,
+   "cited": 16.4,
+   "data_page": 12.7,
+   "share": 7.5,
+   "mentioned": 2.9,
+   "position": 1.4
+  },
+  {
+   "engine": "Google AI Overviews",
+   "answers": 28,
+   "citations": 163,
+   "cited": 21.4,
+   "data_page": 17.9,
+   "share": 4.3,
+   "mentioned": 17.9,
+   "position": 2.7
   },
   {
    "engine": "All engines",
-   "answers": 246,
-   "citations": 527,
-   "cited": 16.3,
-   "data_page": 13.4,
-   "share": 8.7,
-   "mentioned": 4.1,
-   "position": 1.7
+   "answers": 272,
+   "citations": 708,
+   "cited": 16.9,
+   "data_page": 13.2,
+   "share": 6.8,
+   "mentioned": 4.4,
+   "position": 1.6
   }
  ],
  "trend": [
@@ -256,6 +266,35 @@
      "target": 0.0
     }
    }
+  },
+  {
+   "date": "2026-12-15",
+   "perplexity": {
+    "cited": 16.4,
+    "data_page": 12.7
+   },
+   "google_aio": {
+    "cited": 21.4,
+    "data_page": 17.9
+   },
+   "all": {
+    "cited": 16.9,
+    "data_page": 13.2
+   },
+   "experiment": {
+    "treatment": {
+     "answers": 103,
+     "cited": 9.7,
+     "data_page": 9.7,
+     "target": 0.0
+    },
+    "control": {
+     "answers": 103,
+     "cited": 16.5,
+     "data_page": 10.7,
+     "target": 0.0
+    }
+   }
   }
  ],
  "leaderboard": {
@@ -263,52 +302,47 @@
    {
     "brand": "The Block",
     "type": "The Block",
-    "cited": 16.3
-   },
-   {
-    "brand": "CoinGecko",
-    "type": "Data platform",
-    "cited": 6.5
+    "cited": 16.4
    },
    {
     "brand": "DefiLlama",
     "type": "Data platform",
-    "cited": 4.9
-   },
-   {
-    "brand": "Yahoo Finance",
-    "type": "Aggregator",
-    "cited": 3.3
+    "cited": 9.0
    },
    {
     "brand": "CoinMarketCap",
     "type": "Data platform",
-    "cited": 2.8
-   },
-   {
-    "brand": "Dune",
-    "type": "Data platform",
-    "cited": 2.4
+    "cited": 7.0
    },
    {
     "brand": "CoinDesk",
     "type": "Media",
-    "cited": 1.6
+    "cited": 6.1
    },
    {
-    "brand": "Cointelegraph",
-    "type": "Media",
-    "cited": 1.2
-   },
-   {
-    "brand": "Glassnode",
+    "brand": "Dune",
     "type": "Data platform",
-    "cited": 1.2
+    "cited": 4.5
+   },
+   {
+    "brand": "CoinGecko",
+    "type": "Data platform",
+    "cited": 4.1
    },
    {
     "brand": "CoinGlass",
     "type": "Data platform",
-    "cited": 1.2
+    "cited": 4.1
+   },
+   {
+    "brand": "Glassnode",
+    "type": "Data platform",
+    "cited": 3.3
+   },
+   {
+    "brand": "Yahoo Finance",
+    "type": "Aggregator",
+    "cited": 1.6
    },
    {
     "brand": "BitcoinTreasuries",
@@ -316,70 +350,122 @@
     "cited": 1.2
    },
    {
-    "brand": "BeInCrypto",
+    "brand": "Cointelegraph",
     "type": "Media",
-    "cited": 0.4
+    "cited": 0.8
+   }
+  ],
+  "Google AI Overviews": [
+   {
+    "brand": "DefiLlama",
+    "type": "Data platform",
+    "cited": 28.6
+   },
+   {
+    "brand": "The Block",
+    "type": "The Block",
+    "cited": 21.4
+   },
+   {
+    "brand": "CoinMarketCap",
+    "type": "Data platform",
+    "cited": 14.3
+   },
+   {
+    "brand": "CoinGecko",
+    "type": "Data platform",
+    "cited": 14.3
+   },
+   {
+    "brand": "Glassnode",
+    "type": "Data platform",
+    "cited": 14.3
+   },
+   {
+    "brand": "Yahoo Finance",
+    "type": "Aggregator",
+    "cited": 14.3
+   },
+   {
+    "brand": "CoinGlass",
+    "type": "Data platform",
+    "cited": 10.7
+   },
+   {
+    "brand": "SoSoValue",
+    "type": "Data platform",
+    "cited": 3.6
+   },
+   {
+    "brand": "KuCoin News",
+    "type": "Aggregator",
+    "cited": 3.6
    }
   ],
   "All engines": [
    {
     "brand": "The Block",
     "type": "The Block",
-    "cited": 16.3
-   },
-   {
-    "brand": "CoinGecko",
-    "type": "Data platform",
-    "cited": 6.5
+    "cited": 16.9
    },
    {
     "brand": "DefiLlama",
     "type": "Data platform",
-    "cited": 4.9
-   },
-   {
-    "brand": "Yahoo Finance",
-    "type": "Aggregator",
-    "cited": 3.3
+    "cited": 11.0
    },
    {
     "brand": "CoinMarketCap",
     "type": "Data platform",
-    "cited": 2.8
-   },
-   {
-    "brand": "Dune",
-    "type": "Data platform",
-    "cited": 2.4
+    "cited": 7.7
    },
    {
     "brand": "CoinDesk",
     "type": "Media",
-    "cited": 1.6
+    "cited": 5.5
    },
    {
-    "brand": "Cointelegraph",
-    "type": "Media",
-    "cited": 1.2
-   },
-   {
-    "brand": "Glassnode",
+    "brand": "CoinGecko",
     "type": "Data platform",
-    "cited": 1.2
+    "cited": 5.1
    },
    {
     "brand": "CoinGlass",
     "type": "Data platform",
-    "cited": 1.2
+    "cited": 4.8
+   },
+   {
+    "brand": "Glassnode",
+    "type": "Data platform",
+    "cited": 4.4
+   },
+   {
+    "brand": "Dune",
+    "type": "Data platform",
+    "cited": 4.0
+   },
+   {
+    "brand": "Yahoo Finance",
+    "type": "Aggregator",
+    "cited": 2.9
    },
    {
     "brand": "BitcoinTreasuries",
     "type": "Data platform",
-    "cited": 1.2
+    "cited": 1.1
    },
    {
-    "brand": "BeInCrypto",
+    "brand": "Cointelegraph",
     "type": "Media",
+    "cited": 0.7
+   },
+   {
+    "brand": "SoSoValue",
+    "type": "Data platform",
+    "cited": 0.4
+   },
+   {
+    "brand": "KuCoin News",
+    "type": "Aggregator",
     "cited": 0.4
    }
   ]
@@ -388,62 +474,62 @@
   {
    "topic": "ETFs",
    "questions": 14,
-   "all": 21.4,
+   "all": 48.9,
    "ChatGPT": null,
-   "Perplexity": 21.4,
-   "Google AI Overviews": null,
-   "top_competitor": "Yahoo Finance",
-   "top_competitor_pct": 7.1
+   "Perplexity": 48.8,
+   "Google AI Overviews": 50.0,
+   "top_competitor": "CoinMarketCap",
+   "top_competitor_pct": 13.3
   },
   {
    "topic": "Treasuries",
    "questions": 5,
-   "all": 20.0,
+   "all": 33.3,
    "ChatGPT": null,
-   "Perplexity": 20.0,
+   "Perplexity": 33.3,
    "Google AI Overviews": null,
-   "top_competitor": "CoinGecko",
-   "top_competitor_pct": 60.0
+   "top_competitor": "Glassnode",
+   "top_competitor_pct": 33.3
   },
   {
    "topic": "Stablecoins",
    "questions": 7,
-   "all": 14.3,
+   "all": 0.0,
    "ChatGPT": null,
-   "Perplexity": 14.3,
+   "Perplexity": 0.0,
    "Google AI Overviews": null,
-   "top_competitor": "CoinGecko",
-   "top_competitor_pct": 14.3
+   "top_competitor": "Dune",
+   "top_competitor_pct": 23.8
   },
   {
    "topic": "Markets",
    "questions": 13,
-   "all": 17.9,
+   "all": 13.6,
    "ChatGPT": null,
-   "Perplexity": 17.9,
-   "Google AI Overviews": null,
-   "top_competitor": "CoinMarketCap",
-   "top_competitor_pct": 7.7
+   "Perplexity": 7.9,
+   "Google AI Overviews": 50.0,
+   "top_competitor": "CoinGlass",
+   "top_competitor_pct": 20.5
   },
   {
    "topic": "On-chain",
    "questions": 20,
-   "all": 16.7,
+   "all": 8.6,
    "ChatGPT": null,
-   "Perplexity": 16.7,
-   "Google AI Overviews": null,
+   "Perplexity": 8.3,
+   "Google AI Overviews": 10.0,
    "top_competitor": "DefiLlama",
-   "top_competitor_pct": 10.0
+   "top_competitor_pct": 20.0
   },
   {
    "topic": "DeFi",
    "questions": 15,
-   "all": 13.3,
+   "all": 11.3,
    "ChatGPT": null,
    "Perplexity": 13.3,
-   "Google AI Overviews": null,
+   "Google AI Overviews": 0.0,
    "top_competitor": "DefiLlama",
-   "top_competitor_pct": 13.3
+   "top_competitor_pct": 20.8
   },
   {
    "topic": "NFTs",
@@ -458,103 +544,118 @@
   {
    "topic": "Alt. metrics",
    "questions": 6,
-   "all": 11.1,
+   "all": 5.6,
    "ChatGPT": null,
-   "Perplexity": 11.1,
+   "Perplexity": 5.6,
    "Google AI Overviews": null,
-   "top_competitor": "Yahoo Finance",
+   "top_competitor": "CoinDesk",
    "top_competitor_pct": 16.7
   }
  ],
  "page_types": [
   {
+   "type": "Data trackers (/treasuries, /etfs, /price)",
+   "citations": 23
+  },
+  {
    "type": "Data dashboards (/data)",
-   "citations": 27
+   "citations": 15
   },
   {
    "type": "News & newsletters",
    "citations": 10
-  },
-  {
-   "type": "Data trackers (/treasuries, /etfs, /price)",
-   "citations": 9
   }
  ],
  "domains": [
   {
    "domain": "theblock.co",
-   "citations": 46
-  },
-  {
-   "domain": "datawallet.com",
-   "citations": 31
-  },
-  {
-   "domain": "galaxy.com",
-   "citations": 25
-  },
-  {
-   "domain": "coinperps.com",
-   "citations": 16
-  },
-  {
-   "domain": "coingecko.com",
-   "citations": 16
-  },
-  {
-   "domain": "cryptobriefing.com",
-   "citations": 14
-  },
-  {
-   "domain": "cryptokeyhole.com",
-   "citations": 12
-  },
-  {
-   "domain": "growthepie.com",
-   "citations": 10
+   "citations": 48
   },
   {
    "domain": "defillama.com",
-   "citations": 10
+   "citations": 33
   },
   {
-   "domain": "cryptoetf.today",
-   "citations": 9
+   "domain": "datawallet.com",
+   "citations": 24
   },
   {
-   "domain": "x.com",
-   "citations": 9
-  },
-  {
-   "domain": "castlelabs.io",
-   "citations": 9
-  },
-  {
-   "domain": "finance.yahoo.com",
-   "citations": 8
+   "domain": "galaxy.com",
+   "citations": 24
   },
   {
    "domain": "coinmarketcap.com",
-   "citations": 7
+   "citations": 22
   },
   {
-   "domain": "eurostablecoins.xyz",
-   "citations": 7
+   "domain": "coinperps.com",
+   "citations": 17
+  },
+  {
+   "domain": "coindesk.com",
+   "citations": 15
+  },
+  {
+   "domain": "tokenterminal.com",
+   "citations": 15
+  },
+  {
+   "domain": "castlelabs.io",
+   "citations": 14
+  },
+  {
+   "domain": "coinglass.com",
+   "citations": 14
+  },
+  {
+   "domain": "blockchainreporter.net",
+   "citations": 13
+  },
+  {
+   "domain": "coingecko.com",
+   "citations": 13
+  },
+  {
+   "domain": "cryptobriefing.com",
+   "citations": 12
+  },
+  {
+   "domain": "studio.glassnode.com",
+   "citations": 12
+  },
+  {
+   "domain": "app.rwa.xyz",
+   "citations": 12
   }
  ],
  "questions": [
   {
-   "id": "etf-04",
-   "question": "How have Solana ETFs performed since launch in terms of inflows?",
+   "id": "etf-13",
+   "question": "What are the latest daily net flows for XRP ETFs?",
    "topic": "ETFs",
    "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [
-    "BeInCrypto (1)",
-    "CoinMarketCap (1)"
+    "Yahoo Finance (1)",
+    "CoinGlass (1)",
+    "Glassnode (1)"
    ],
-   "target": "/data/etfs/solana-etfs"
+   "target": "/data/etfs/xrp-etfs"
+  },
+  {
+   "id": "dfi-13",
+   "question": "Which issuers lead the tokenized real-world asset market?",
+   "topic": "DeFi",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "Dune (3)",
+    "CoinMarketCap (1)",
+    "Yahoo Finance (1)"
+   ],
+   "target": "/data/decentralized-finance/real-world-assets"
   },
   {
    "id": "tre-03",
@@ -564,36 +665,165 @@
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [
-    "BitcoinTreasuries (3)",
-    "CoinGecko (3)"
+    "Glassnode (3)",
+    "DefiLlama (2)"
    ],
    "target": "/data/treasuries/ethereum-treasuries"
   },
   {
-   "id": "onc-10",
-   "question": "How is Robinhood Chain adoption growing?",
-   "topic": "On-chain",
+   "id": "stb-02",
+   "question": "What is USDT's market share among stablecoins?",
+   "topic": "Stablecoins",
+   "cited": 0,
+   "answers": 3,
+   "cited_pct": 0.0,
+   "winners": [
+    "DefiLlama (2)",
+    "Dune (2)"
+   ],
+   "target": "/data/stablecoins/usd-pegged"
+  },
+  {
+   "id": "mkt-01",
+   "question": "Which crypto exchanges have the highest spot trading volume?",
+   "topic": "Markets",
+   "cited": 0,
+   "answers": 3,
+   "cited_pct": 0.0,
+   "winners": [
+    "CoinMarketCap (3)",
+    "CoinGecko (1)"
+   ],
+   "target": "/data/crypto-markets/spot"
+  },
+  {
+   "id": "mkt-02",
+   "question": "What is Binance's market share of crypto spot volume?",
+   "topic": "Markets",
    "cited": 0,
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [
     "CoinDesk (3)",
-    "CoinMarketCap (3)"
+    "CoinMarketCap (2)"
    ],
-   "target": "/data/on-chain-metrics/robinhood-chain"
+   "target": "/data/crypto-markets/spot"
   },
   {
    "id": "mkt-13",
    "question": "How have crypto mining stocks performed compared to Bitcoin this year?",
    "topic": "Markets",
    "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "Cointelegraph (2)",
+    "CoinMarketCap (1)"
+   ],
+   "target": "/data/crypto-markets/public-companies"
+  },
+  {
+   "id": "onc-18",
+   "question": "How much fee revenue does Hyperliquid generate per month?",
+   "topic": "On-chain",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "DefiLlama (4)",
+    "Yahoo Finance (1)"
+   ],
+   "target": "/data/on-chain-metrics/hyperliquid"
+  },
+  {
+   "id": "onc-20",
+   "question": "How many active addresses does Avalanche have?",
+   "topic": "On-chain",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "DefiLlama (3)",
+    "Yahoo Finance (1)"
+   ],
+   "target": "/data/on-chain-metrics/avalanche"
+  },
+  {
+   "id": "dfi-08",
+   "question": "Which blockchains have the most total value locked in DeFi?",
+   "topic": "DeFi",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "CoinGecko (1)",
+    "DefiLlama (1)"
+   ],
+   "target": "/data/decentralized-finance/total-value-locked-tvl"
+  },
+  {
+   "id": "dfi-09",
+   "question": "How has DeFi total value locked changed over the past year?",
+   "topic": "DeFi",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "DefiLlama (1)",
+    "Yahoo Finance (1)"
+   ],
+   "target": "/data/decentralized-finance/total-value-locked-tvl"
+  },
+  {
+   "id": "dfi-11",
+   "question": "How much in total deposits do DeFi lending protocols hold?",
+   "topic": "DeFi",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "DefiLlama (1)",
+    "KuCoin News (1)"
+   ],
+   "target": "/data/decentralized-finance/cryptocurrency-lending"
+  },
+  {
+   "id": "dfi-14",
+   "question": "Which perpetual DEX has the highest trading volume?",
+   "topic": "DeFi",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "DefiLlama (4)",
+    "CoinGecko (1)"
+   ],
+   "target": "/data/decentralized-finance/derivatives"
+  },
+  {
+   "id": "dfi-15",
+   "question": "What is the open interest on decentralized perpetual exchanges?",
+   "topic": "DeFi",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "CoinGecko (1)",
+    "DefiLlama (1)"
+   ],
+   "target": "/data/decentralized-finance/derivatives"
+  },
+  {
+   "id": "etf-04",
+   "question": "How have Solana ETFs performed since launch in terms of inflows?",
+   "topic": "ETFs",
+   "cited": 0,
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [
-    "Cointelegraph (3)",
-    "Yahoo Finance (1)"
+    "CoinMarketCap (3)"
    ],
-   "target": "/data/crypto-markets/public-companies"
+   "target": "/data/etfs/solana-etfs"
   },
   {
    "id": "etf-05",
@@ -608,28 +838,16 @@
    "target": "/data/etfs/xrp-etfs"
   },
   {
-   "id": "tre-01",
-   "question": "Which public companies hold the most Bitcoin?",
+   "id": "tre-05",
+   "question": "How has the number of crypto treasury companies changed in 2026?",
    "topic": "Treasuries",
    "cited": 0,
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [
-    "CoinGecko (3)"
+    "CoinMarketCap (3)"
    ],
-   "target": "/data/treasuries/bitcoin-treasuries"
-  },
-  {
-   "id": "tre-02",
-   "question": "How much Bitcoin do corporate treasuries hold in total?",
-   "topic": "Treasuries",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [
-    "CoinGecko (3)"
-   ],
-   "target": "/data/treasuries/bitcoin-treasuries"
+   "target": "/data/treasuries/crypto-treasuries"
   },
   {
    "id": "stb-01",
@@ -639,33 +857,9 @@
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [
-    "CoinGecko (3)"
+    "CoinGecko (2)"
    ],
    "target": "/data/stablecoins/usd-pegged"
-  },
-  {
-   "id": "mkt-01",
-   "question": "Which crypto exchanges have the highest spot trading volume?",
-   "topic": "Markets",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [
-    "CoinMarketCap (3)"
-   ],
-   "target": "/data/crypto-markets/spot"
-  },
-  {
-   "id": "mkt-02",
-   "question": "What is Binance's market share of crypto spot volume?",
-   "topic": "Markets",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [
-    "CoinDesk (1)"
-   ],
-   "target": "/data/crypto-markets/spot"
   },
   {
    "id": "mkt-03",
@@ -680,16 +874,64 @@
    "target": "/data/crypto-markets/futures"
   },
   {
-   "id": "mkt-07",
-   "question": "How has the stock performance of crypto public companies like Coinbase and MicroStrategy compared this year?",
+   "id": "mkt-05",
+   "question": "How large is Bitcoin options open interest on Deribit and CME?",
    "topic": "Markets",
+   "cited": 0,
+   "answers": 2,
+   "cited_pct": 0.0,
+   "winners": [
+    "CoinGlass (1)"
+   ],
+   "target": "/data/crypto-markets/options"
+  },
+  {
+   "id": "onc-01",
+   "question": "How many daily active addresses does Bitcoin have?",
+   "topic": "On-chain",
    "cited": 0,
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [
-    "Yahoo Finance (1)"
+    "CoinGlass (3)"
    ],
-   "target": "/data/crypto-markets/public-companies"
+   "target": "/data/on-chain-metrics/bitcoin"
+  },
+  {
+   "id": "onc-09",
+   "question": "What are the key on-chain metrics for Avalanche?",
+   "topic": "On-chain",
+   "cited": 0,
+   "answers": 3,
+   "cited_pct": 0.0,
+   "winners": [
+    "DefiLlama (3)"
+   ],
+   "target": "/data/on-chain-metrics/avalanche"
+  },
+  {
+   "id": "dfi-04",
+   "question": "What is Polymarket's monthly trading volume compared to Kalshi?",
+   "topic": "DeFi",
+   "cited": 0,
+   "answers": 3,
+   "cited_pct": 0.0,
+   "winners": [
+    "CoinDesk (3)"
+   ],
+   "target": "/data/decentralized-finance/prediction-markets"
+  },
+  {
+   "id": "dfi-05",
+   "question": "How big is the tokenized real-world assets market?",
+   "topic": "DeFi",
+   "cited": 0,
+   "answers": 3,
+   "cited_pct": 0.0,
+   "winners": [
+    "Dune (3)"
+   ],
+   "target": "/data/decentralized-finance/real-world-assets"
   },
   {
    "id": "dfi-07",
@@ -716,120 +958,100 @@
    "target": "/data/nft-non-fungible-tokens/marketplaces"
   },
   {
-   "id": "alt-03",
-   "question": "How has Google search interest in Bitcoin changed recently?",
+   "id": "alt-02",
+   "question": "How has crypto VC funding trended over the last few years?",
    "topic": "Alt. metrics",
    "cited": 0,
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [
-    "Yahoo Finance (3)"
+    "CoinDesk (3)"
    ],
-   "target": "/data/alternative-crypto-metrics/web-traffic"
+   "target": "/data/alternative-crypto-metrics/crypto-funding"
+  },
+  {
+   "id": "stb-07",
+   "question": "How has EURC supply grown this year?",
+   "topic": "Stablecoins",
+   "cited": 0,
+   "answers": 3,
+   "cited_pct": 0.0,
+   "winners": [
+    "Dune (3)"
+   ],
+   "target": "/data/stablecoins/non-usd-pegged"
   },
   {
    "id": "etf-11",
    "question": "What is the daily trading volume of spot Solana ETFs?",
    "topic": "ETFs",
    "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [
-    "Glassnode (2)"
+    "SoSoValue (1)"
    ],
    "target": "/data/etfs/solana-etfs"
   },
   {
-   "id": "onc-12",
-   "question": "How many daily active addresses does Ethereum have?",
+   "id": "mkt-09",
+   "question": "Which exchanges have the highest Bitcoin futures open interest?",
+   "topic": "Markets",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "CoinGlass (4)"
+   ],
+   "target": "/data/crypto-markets/futures"
+  },
+  {
+   "id": "mkt-11",
+   "question": "How large is Ethereum options open interest?",
+   "topic": "Markets",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "CoinGlass (1)"
+   ],
+   "target": "/data/crypto-markets/options"
+  },
+  {
+   "id": "onc-11",
+   "question": "What is Bitcoin's current network hashrate?",
    "topic": "On-chain",
    "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [
     "Glassnode (1)"
    ],
-   "target": "/data/on-chain-metrics/ethereum"
+   "target": "/data/on-chain-metrics/bitcoin"
+  },
+  {
+   "id": "onc-13",
+   "question": "How many daily active addresses does Solana have?",
+   "topic": "On-chain",
+   "cited": 0,
+   "answers": 4,
+   "cited_pct": 0.0,
+   "winners": [
+    "Glassnode (4)"
+   ],
+   "target": "/data/on-chain-metrics/solana"
   },
   {
    "id": "onc-16",
    "question": "How much fee revenue does Base generate?",
    "topic": "On-chain",
    "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [
-    "Dune (3)"
+    "DefiLlama (4)"
    ],
    "target": "/data/on-chain-metrics/base"
-  },
-  {
-   "id": "onc-18",
-   "question": "How much fee revenue does Hyperliquid generate per month?",
-   "topic": "On-chain",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [
-    "DefiLlama (3)"
-   ],
-   "target": "/data/on-chain-metrics/hyperliquid"
-  },
-  {
-   "id": "dfi-08",
-   "question": "Which blockchains have the most total value locked in DeFi?",
-   "topic": "DeFi",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [
-    "CoinGecko (1)"
-   ],
-   "target": "/data/decentralized-finance/total-value-locked-tvl"
-  },
-  {
-   "id": "dfi-13",
-   "question": "Which issuers lead the tokenized real-world asset market?",
-   "topic": "DeFi",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [
-    "Dune (3)"
-   ],
-   "target": "/data/decentralized-finance/real-world-assets"
-  },
-  {
-   "id": "dfi-14",
-   "question": "Which perpetual DEX has the highest trading volume?",
-   "topic": "DeFi",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [
-    "DefiLlama (3)"
-   ],
-   "target": "/data/decentralized-finance/derivatives"
-  },
-  {
-   "id": "etf-01",
-   "question": "How much money flowed into spot Bitcoin ETFs this week?",
-   "topic": "ETFs",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/etfs/bitcoin-etf"
-  },
-  {
-   "id": "etf-02",
-   "question": "Which spot Bitcoin ETF has the most assets under management?",
-   "topic": "ETFs",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/etfs/bitcoin-etf"
   },
   {
    "id": "etf-03",
@@ -852,26 +1074,6 @@
    "target": "/data/etfs/etf-comparison"
   },
   {
-   "id": "tre-05",
-   "question": "How has the number of crypto treasury companies changed in 2026?",
-   "topic": "Treasuries",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/treasuries/crypto-treasuries"
-  },
-  {
-   "id": "stb-02",
-   "question": "What is USDT's market share among stablecoins?",
-   "topic": "Stablecoins",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/stablecoins/usd-pegged"
-  },
-  {
    "id": "stb-03",
    "question": "How has USDC supply changed over the past year?",
    "topic": "Stablecoins",
@@ -892,6 +1094,16 @@
    "target": "/data/stablecoins/non-usd-pegged"
   },
   {
+   "id": "stb-05",
+   "question": "How big is the gold-backed stablecoin market?",
+   "topic": "Stablecoins",
+   "cited": 0,
+   "answers": 3,
+   "cited_pct": 0.0,
+   "winners": [],
+   "target": "/data/stablecoins/non-fiat-pegged"
+  },
+  {
    "id": "mkt-04",
    "question": "What are current Bitcoin perpetual funding rates?",
    "topic": "Markets",
@@ -900,16 +1112,6 @@
    "cited_pct": 0.0,
    "winners": [],
    "target": "/data/crypto-markets/futures"
-  },
-  {
-   "id": "mkt-05",
-   "question": "How large is Bitcoin options open interest on Deribit and CME?",
-   "topic": "Markets",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/crypto-markets/options"
   },
   {
    "id": "mkt-06",
@@ -922,14 +1124,14 @@
    "target": "/data/crypto-markets/cme-cots"
   },
   {
-   "id": "onc-01",
-   "question": "How many daily active addresses does Bitcoin have?",
-   "topic": "On-chain",
+   "id": "mkt-07",
+   "question": "How has the stock performance of crypto public companies like Coinbase and MicroStrategy compared this year?",
+   "topic": "Markets",
    "cited": 0,
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [],
-   "target": "/data/on-chain-metrics/bitcoin"
+   "target": "/data/crypto-markets/public-companies"
   },
   {
    "id": "onc-02",
@@ -972,16 +1174,6 @@
    "target": "/data/on-chain-metrics/solana"
   },
   {
-   "id": "onc-06",
-   "question": "Compare Bitcoin, Ethereum and Solana transaction fees and activity",
-   "topic": "On-chain",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/on-chain-metrics/comparison-bitcoin-ethereum-solana"
-  },
-  {
    "id": "onc-07",
    "question": "What is Hyperliquid's daily trading volume and open interest?",
    "topic": "On-chain",
@@ -1010,26 +1202,6 @@
    "cited_pct": 0.0,
    "winners": [],
    "target": "/data/decentralized-finance/cryptocurrency-lending"
-  },
-  {
-   "id": "dfi-04",
-   "question": "What is Polymarket's monthly trading volume compared to Kalshi?",
-   "topic": "DeFi",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/decentralized-finance/prediction-markets"
-  },
-  {
-   "id": "dfi-05",
-   "question": "How big is the tokenized real-world assets market?",
-   "topic": "DeFi",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/decentralized-finance/real-world-assets"
   },
   {
    "id": "dfi-06",
@@ -1062,14 +1234,14 @@
    "target": "/data/alternative-crypto-metrics/crypto-funding"
   },
   {
-   "id": "alt-02",
-   "question": "How has crypto VC funding trended over the last few years?",
+   "id": "alt-03",
+   "question": "How has Google search interest in Bitcoin changed recently?",
    "topic": "Alt. metrics",
    "cited": 0,
    "answers": 3,
    "cited_pct": 0.0,
    "winners": [],
-   "target": "/data/alternative-crypto-metrics/crypto-funding"
+   "target": "/data/alternative-crypto-metrics/web-traffic"
   },
   {
    "id": "alt-05",
@@ -1102,26 +1274,6 @@
    "target": "/data/stablecoins/non-usd-pegged"
   },
   {
-   "id": "stb-07",
-   "question": "How has EURC supply grown this year?",
-   "topic": "Stablecoins",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/stablecoins/non-usd-pegged"
-  },
-  {
-   "id": "etf-08",
-   "question": "What are total assets under management in US spot Bitcoin ETFs?",
-   "topic": "ETFs",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/etfs/bitcoin-etf"
-  },
-  {
    "id": "etf-10",
    "question": "How much ETH do US spot Ethereum ETFs hold?",
    "topic": "ETFs",
@@ -1132,61 +1284,11 @@
    "target": "/data/etfs/ethereum-etfs"
   },
   {
-   "id": "etf-12",
-   "question": "Which Solana ETF has the most assets?",
-   "topic": "ETFs",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/etfs/solana-etfs"
-  },
-  {
-   "id": "etf-13",
-   "question": "What are the latest daily net flows for XRP ETFs?",
-   "topic": "ETFs",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/etfs/xrp-etfs"
-  },
-  {
-   "id": "mkt-08",
-   "question": "What was total crypto spot exchange volume last month?",
-   "topic": "Markets",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/crypto-markets/spot"
-  },
-  {
-   "id": "mkt-09",
-   "question": "Which exchanges have the highest Bitcoin futures open interest?",
-   "topic": "Markets",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/crypto-markets/futures"
-  },
-  {
-   "id": "onc-11",
-   "question": "What is Bitcoin's current network hashrate?",
-   "topic": "On-chain",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/on-chain-metrics/bitcoin"
-  },
-  {
    "id": "onc-14",
    "question": "How much revenue do Solana validators earn from fees per month?",
    "topic": "On-chain",
    "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [],
    "target": "/data/on-chain-metrics/solana"
@@ -1196,7 +1298,7 @@
    "question": "How many transactions does Base process per day?",
    "topic": "On-chain",
    "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [],
    "target": "/data/on-chain-metrics/base"
@@ -1206,37 +1308,17 @@
    "question": "How many users trade on Hyperliquid each day?",
    "topic": "On-chain",
    "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [],
    "target": "/data/on-chain-metrics/hyperliquid"
-  },
-  {
-   "id": "dfi-09",
-   "question": "How has DeFi total value locked changed over the past year?",
-   "topic": "DeFi",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/decentralized-finance/total-value-locked-tvl"
   },
   {
    "id": "dfi-10",
    "question": "What is Aave's market share of DeFi lending?",
    "topic": "DeFi",
    "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/decentralized-finance/cryptocurrency-lending"
-  },
-  {
-   "id": "dfi-11",
-   "question": "How much in total deposits do DeFi lending protocols hold?",
-   "topic": "DeFi",
-   "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [],
    "target": "/data/decentralized-finance/cryptocurrency-lending"
@@ -1246,72 +1328,126 @@
    "question": "How much tokenized US Treasury debt is on-chain?",
    "topic": "DeFi",
    "cited": 0,
-   "answers": 3,
+   "answers": 4,
    "cited_pct": 0.0,
    "winners": [],
    "target": "/data/decentralized-finance/real-world-assets"
   },
   {
-   "id": "dfi-15",
-   "question": "What is the open interest on decentralized perpetual exchanges?",
-   "topic": "DeFi",
-   "cited": 0,
-   "answers": 3,
-   "cited_pct": 0.0,
-   "winners": [],
-   "target": "/data/decentralized-finance/derivatives"
+   "id": "mkt-08",
+   "question": "What was total crypto spot exchange volume last month?",
+   "topic": "Markets",
+   "cited": 1,
+   "answers": 4,
+   "cited_pct": 25.0,
+   "winners": [
+    "CoinDesk (3)",
+    "CoinMarketCap (1)"
+   ],
+   "target": "/data/crypto-markets/spot"
   },
   {
-   "id": "onc-20",
-   "question": "How many active addresses does Avalanche have?",
+   "id": "onc-12",
+   "question": "How many daily active addresses does Ethereum have?",
    "topic": "On-chain",
    "cited": 1,
-   "answers": 3,
-   "cited_pct": 33.3,
-   "winners": [],
-   "target": "/data/on-chain-metrics/avalanche"
-  },
-  {
-   "id": "alt-04",
-   "question": "How many SEC filings mention blockchain or crypto?",
-   "topic": "Alt. metrics",
-   "cited": 2,
-   "answers": 3,
-   "cited_pct": 66.7,
-   "winners": [],
-   "target": "/data/alternative-crypto-metrics/web-traffic"
+   "answers": 4,
+   "cited_pct": 25.0,
+   "winners": [
+    "Glassnode (1)"
+   ],
+   "target": "/data/on-chain-metrics/ethereum"
   },
   {
    "id": "mkt-10",
    "question": "What was monthly Bitcoin options trading volume?",
    "topic": "Markets",
-   "cited": 2,
-   "answers": 3,
-   "cited_pct": 66.7,
+   "cited": 1,
+   "answers": 4,
+   "cited_pct": 25.0,
    "winners": [],
    "target": "/data/crypto-markets/options"
   },
   {
-   "id": "mkt-11",
-   "question": "How large is Ethereum options open interest?",
-   "topic": "Markets",
-   "cited": 2,
-   "answers": 3,
-   "cited_pct": 66.7,
+   "id": "onc-19",
+   "question": "How many daily transactions does the Avalanche C-Chain process?",
+   "topic": "On-chain",
+   "cited": 1,
+   "answers": 4,
+   "cited_pct": 25.0,
    "winners": [],
-   "target": "/data/crypto-markets/options"
+   "target": "/data/on-chain-metrics/avalanche"
   },
   {
-   "id": "onc-09",
-   "question": "What are the key on-chain metrics for Avalanche?",
+   "id": "tre-04",
+   "question": "Which public companies hold Solana on their balance sheet?",
+   "topic": "Treasuries",
+   "cited": 1,
+   "answers": 3,
+   "cited_pct": 33.3,
+   "winners": [
+    "CoinGecko (3)",
+    "DefiLlama (1)"
+   ],
+   "target": "/data/treasuries/solana-treasuries"
+  },
+  {
+   "id": "tre-02",
+   "question": "How much Bitcoin do corporate treasuries hold in total?",
+   "topic": "Treasuries",
+   "cited": 1,
+   "answers": 3,
+   "cited_pct": 33.3,
+   "winners": [
+    "Glassnode (2)"
+   ],
+   "target": "/data/treasuries/bitcoin-treasuries"
+  },
+  {
+   "id": "onc-06",
+   "question": "Compare Bitcoin, Ethereum and Solana transaction fees and activity",
+   "topic": "On-chain",
+   "cited": 1,
+   "answers": 3,
+   "cited_pct": 33.3,
+   "winners": [],
+   "target": "/data/on-chain-metrics/comparison-bitcoin-ethereum-solana"
+  },
+  {
+   "id": "alt-04",
+   "question": "How many SEC filings mention blockchain or crypto?",
+   "topic": "Alt. metrics",
+   "cited": 1,
+   "answers": 3,
+   "cited_pct": 33.3,
+   "winners": [],
+   "target": "/data/alternative-crypto-metrics/web-traffic"
+  },
+  {
+   "id": "onc-10",
+   "question": "How is Robinhood Chain adoption growing?",
    "topic": "On-chain",
    "cited": 3,
    "answers": 3,
    "cited_pct": 100.0,
    "winners": [
-    "DefiLlama (3)"
+    "CoinDesk (3)",
+    "CoinMarketCap (3)"
    ],
-   "target": "/data/on-chain-metrics/avalanche"
+   "target": "/data/on-chain-metrics/robinhood-chain"
+  },
+  {
+   "id": "mkt-12",
+   "question": "What is the combined market cap of publicly traded crypto companies?",
+   "topic": "Markets",
+   "cited": 4,
+   "answers": 4,
+   "cited_pct": 100.0,
+   "winners": [
+    "CoinGecko (1)",
+    "CoinMarketCap (1)"
+   ],
+   "target": "/data/crypto-markets/public-companies"
   },
   {
    "id": "etf-07",
@@ -1320,28 +1456,54 @@
    "cited": 3,
    "answers": 3,
    "cited_pct": 100.0,
-   "winners": [],
+   "winners": [
+    "CoinMarketCap (3)"
+   ],
    "target": "/data/etfs/crypto-etfs"
   },
   {
-   "id": "tre-04",
-   "question": "Which public companies hold Solana on their balance sheet?",
+   "id": "tre-01",
+   "question": "Which public companies hold the most Bitcoin?",
    "topic": "Treasuries",
    "cited": 3,
    "answers": 3,
    "cited_pct": 100.0,
-   "winners": [],
-   "target": "/data/treasuries/solana-treasuries"
+   "winners": [
+    "BitcoinTreasuries (3)"
+   ],
+   "target": "/data/treasuries/bitcoin-treasuries"
   },
   {
-   "id": "stb-05",
-   "question": "How big is the gold-backed stablecoin market?",
-   "topic": "Stablecoins",
+   "id": "dfi-02",
+   "question": "What is the DEX to CEX spot volume ratio?",
+   "topic": "DeFi",
+   "cited": 3,
+   "answers": 3,
+   "cited_pct": 100.0,
+   "winners": [
+    "CoinGecko (1)"
+   ],
+   "target": "/data/decentralized-finance/dex-non-custodial"
+  },
+  {
+   "id": "etf-01",
+   "question": "How much money flowed into spot Bitcoin ETFs this week?",
+   "topic": "ETFs",
+   "cited": 2,
+   "answers": 2,
+   "cited_pct": 100.0,
+   "winners": [],
+   "target": "/data/etfs/bitcoin-etf"
+  },
+  {
+   "id": "etf-02",
+   "question": "Which spot Bitcoin ETF has the most assets under management?",
+   "topic": "ETFs",
    "cited": 3,
    "answers": 3,
    "cited_pct": 100.0,
    "winners": [],
-   "target": "/data/stablecoins/non-fiat-pegged"
+   "target": "/data/etfs/bitcoin-etf"
   },
   {
    "id": "dfi-01",
@@ -1354,14 +1516,14 @@
    "target": "/data/decentralized-finance/dex-non-custodial"
   },
   {
-   "id": "dfi-02",
-   "question": "What is the DEX to CEX spot volume ratio?",
-   "topic": "DeFi",
+   "id": "etf-08",
+   "question": "What are total assets under management in US spot Bitcoin ETFs?",
+   "topic": "ETFs",
    "cited": 3,
    "answers": 3,
    "cited_pct": 100.0,
    "winners": [],
-   "target": "/data/decentralized-finance/dex-non-custodial"
+   "target": "/data/etfs/bitcoin-etf"
   },
   {
    "id": "etf-09",
@@ -1374,44 +1536,24 @@
    "target": "/data/etfs/ethereum-etfs"
   },
   {
+   "id": "etf-12",
+   "question": "Which Solana ETF has the most assets?",
+   "topic": "ETFs",
+   "cited": 4,
+   "answers": 4,
+   "cited_pct": 100.0,
+   "winners": [],
+   "target": "/data/etfs/solana-etfs"
+  },
+  {
    "id": "etf-14",
    "question": "Which XRP ETF issuer has the largest market share?",
    "topic": "ETFs",
-   "cited": 3,
-   "answers": 3,
+   "cited": 4,
+   "answers": 4,
    "cited_pct": 100.0,
    "winners": [],
    "target": "/data/etfs/xrp-etfs"
-  },
-  {
-   "id": "mkt-12",
-   "question": "What is the combined market cap of publicly traded crypto companies?",
-   "topic": "Markets",
-   "cited": 3,
-   "answers": 3,
-   "cited_pct": 100.0,
-   "winners": [],
-   "target": "/data/crypto-markets/public-companies"
-  },
-  {
-   "id": "onc-13",
-   "question": "How many daily active addresses does Solana have?",
-   "topic": "On-chain",
-   "cited": 3,
-   "answers": 3,
-   "cited_pct": 100.0,
-   "winners": [],
-   "target": "/data/on-chain-metrics/solana"
-  },
-  {
-   "id": "onc-19",
-   "question": "How many daily transactions does the Avalanche C-Chain process?",
-   "topic": "On-chain",
-   "cited": 3,
-   "answers": 3,
-   "cited_pct": 100.0,
-   "winners": [],
-   "target": "/data/on-chain-metrics/avalanche"
   }
  ],
  "experiment": {
@@ -1419,15 +1561,15 @@
   "week0": null,
   "groups": {
    "treatment": {
-    "answers": 90,
-    "cited": 18.9,
-    "data_page": 16.7,
+    "answers": 103,
+    "cited": 9.7,
+    "data_page": 9.7,
     "target": 0.0
    },
    "control": {
-    "answers": 90,
-    "cited": 6.7,
-    "data_page": 3.3,
+    "answers": 103,
+    "cited": 16.5,
+    "data_page": 10.7,
     "target": 0.0
    }
   },
@@ -1460,9 +1602,9 @@
     },
     "control": {
      "page": "/data/etfs/bitcoin-etf",
-     "answers": 9,
-     "cited": 0.0,
-     "data_page": 0.0,
+     "answers": 8,
+     "cited": 100.0,
+     "data_page": 75.0,
      "target": 0.0
     }
    },
@@ -1470,16 +1612,16 @@
     "topic": "etfs",
     "treatment": {
      "page": "/data/etfs/xrp-etfs",
-     "answers": 9,
-     "cited": 33.3,
-     "data_page": 33.3,
+     "answers": 11,
+     "cited": 36.4,
+     "data_page": 36.4,
      "target": 0.0
     },
     "control": {
      "page": "/data/etfs/solana-etfs",
-     "answers": 9,
-     "cited": 0.0,
-     "data_page": 0.0,
+     "answers": 11,
+     "cited": 36.4,
+     "data_page": 36.4,
      "target": 0.0
     }
    },
@@ -1487,14 +1629,14 @@
     "topic": "markets",
     "treatment": {
      "page": "/data/crypto-markets/spot",
-     "answers": 9,
-     "cited": 0.0,
-     "data_page": 0.0,
+     "answers": 10,
+     "cited": 10.0,
+     "data_page": 10.0,
      "target": 0.0
     },
     "control": {
      "page": "/data/crypto-markets/futures",
-     "answers": 9,
+     "answers": 10,
      "cited": 0.0,
      "data_page": 0.0,
      "target": 0.0
@@ -1504,15 +1646,15 @@
     "topic": "markets",
     "treatment": {
      "page": "/data/crypto-markets/options",
-     "answers": 9,
-     "cited": 44.4,
-     "data_page": 22.2,
+     "answers": 10,
+     "cited": 10.0,
+     "data_page": 10.0,
      "target": 0.0
     },
     "control": {
      "page": "/data/crypto-markets/public-companies",
-     "answers": 9,
-     "cited": 33.3,
+     "answers": 11,
+     "cited": 36.4,
      "data_page": 0.0,
      "target": 0.0
     }
@@ -1521,16 +1663,16 @@
     "topic": "onchain",
     "treatment": {
      "page": "/data/on-chain-metrics/bitcoin",
-     "answers": 9,
+     "answers": 10,
      "cited": 0.0,
      "data_page": 0.0,
      "target": 0.0
     },
     "control": {
      "page": "/data/on-chain-metrics/ethereum",
-     "answers": 9,
-     "cited": 0.0,
-     "data_page": 0.0,
+     "answers": 10,
+     "cited": 10.0,
+     "data_page": 10.0,
      "target": 0.0
     }
    },
@@ -1538,16 +1680,16 @@
     "topic": "onchain",
     "treatment": {
      "page": "/data/on-chain-metrics/base",
-     "answers": 9,
+     "answers": 11,
      "cited": 0.0,
      "data_page": 0.0,
      "target": 0.0
     },
     "control": {
      "page": "/data/on-chain-metrics/solana",
-     "answers": 9,
-     "cited": 33.3,
-     "data_page": 33.3,
+     "answers": 11,
+     "cited": 0.0,
+     "data_page": 0.0,
      "target": 0.0
     }
    },
@@ -1555,14 +1697,14 @@
     "topic": "onchain",
     "treatment": {
      "page": "/data/on-chain-metrics/avalanche",
-     "answers": 9,
-     "cited": 77.8,
-     "data_page": 77.8,
+     "answers": 11,
+     "cited": 9.1,
+     "data_page": 9.1,
      "target": 0.0
     },
     "control": {
      "page": "/data/on-chain-metrics/hyperliquid",
-     "answers": 9,
+     "answers": 11,
      "cited": 0.0,
      "data_page": 0.0,
      "target": 0.0
@@ -1572,14 +1714,14 @@
     "topic": "defi",
     "treatment": {
      "page": "/data/decentralized-finance/cryptocurrency-lending",
-     "answers": 9,
+     "answers": 11,
      "cited": 0.0,
      "data_page": 0.0,
      "target": 0.0
     },
     "control": {
      "page": "/data/decentralized-finance/total-value-locked-tvl",
-     "answers": 9,
+     "answers": 11,
      "cited": 0.0,
      "data_page": 0.0,
      "target": 0.0
@@ -1589,14 +1731,14 @@
     "topic": "defi",
     "treatment": {
      "page": "/data/decentralized-finance/derivatives",
-     "answers": 9,
+     "answers": 11,
      "cited": 0.0,
      "data_page": 0.0,
      "target": 0.0
     },
     "control": {
      "page": "/data/decentralized-finance/real-world-assets",
-     "answers": 9,
+     "answers": 11,
      "cited": 0.0,
      "data_page": 0.0,
      "target": 0.0

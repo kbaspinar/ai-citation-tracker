@@ -13080,6 +13080,1475 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-15",
+   "n_calls": 574,
+   "n_errors": 302,
+   "engines": {
+    "google_aio": {
+     "runs": 28,
+     "aio_present_rate": 100.0,
+     "own_citation_rate": 21.4,
+     "own_target_hit_rate": 0.0,
+     "own_data_page_rate": 17.9,
+     "own_citation_share": 4.3,
+     "own_mention_rate": 17.9,
+     "own_avg_position": 2.7,
+     "brands": [
+      {
+       "brand": "defillama",
+       "label": "DefiLlama",
+       "citation_rate": 28.6,
+       "citation_share": 7.4,
+       "mention_rate": 17.9
+      },
+      {
+       "brand": "theblock",
+       "label": "The Block",
+       "citation_rate": 21.4,
+       "citation_share": 4.3,
+       "mention_rate": 17.9
+      },
+      {
+       "brand": "coinmarketcap",
+       "label": "CoinMarketCap",
+       "citation_rate": 14.3,
+       "citation_share": 2.5,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "coingecko",
+       "label": "CoinGecko",
+       "citation_rate": 14.3,
+       "citation_share": 2.5,
+       "mention_rate": 10.7
+      },
+      {
+       "brand": "glassnode",
+       "label": "Glassnode",
+       "citation_rate": 14.3,
+       "citation_share": 2.5,
+       "mention_rate": 10.7
+      },
+      {
+       "brand": "yahoofinance",
+       "label": "Yahoo Finance",
+       "citation_rate": 14.3,
+       "citation_share": 2.5,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "coinglass",
+       "label": "CoinGlass",
+       "citation_rate": 10.7,
+       "citation_share": 2.5,
+       "mention_rate": 10.7
+      },
+      {
+       "brand": "sosovalue",
+       "label": "SoSoValue",
+       "citation_rate": 3.6,
+       "citation_share": 0.6,
+       "mention_rate": 3.6
+      },
+      {
+       "brand": "kucoin",
+       "label": "KuCoin News",
+       "citation_rate": 3.6,
+       "citation_share": 0.6,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "coindesk",
+       "label": "CoinDesk",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "decrypt",
+       "label": "Decrypt",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "beincrypto",
+       "label": "BeInCrypto",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "cointelegraph",
+       "label": "Cointelegraph",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "dune",
+       "label": "Dune",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "kaiko",
+       "label": "Kaiko",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "artemis",
+       "label": "Artemis",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "farside",
+       "label": "Farside",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "bitcointreasuries",
+       "label": "BitcoinTreasuries",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      }
+     ],
+     "top_domains": [
+      [
+       "defillama.com",
+       11
+      ],
+      [
+       "tokenterminal.com",
+       9
+      ],
+      [
+       "www.theblock.co",
+       7
+      ],
+      [
+       "www.coinglass.com",
+       4
+      ],
+      [
+       "studio.glassnode.com",
+       4
+      ],
+      [
+       "coinmarketcap.com",
+       4
+      ],
+      [
+       "coinlaw.io",
+       4
+      ],
+      [
+       "www.coingecko.com",
+       4
+      ],
+      [
+       "finance.yahoo.com",
+       4
+      ],
+      [
+       "www.coinperps.com",
+       3
+      ],
+      [
+       "metamask.com",
+       3
+      ],
+      [
+       "www.cmegroup.com",
+       3
+      ],
+      [
+       "www.youtube.com",
+       3
+      ],
+      [
+       "bitquery.io",
+       3
+      ],
+      [
+       "app.rwa.xyz",
+       3
+      ]
+     ]
+    },
+    "perplexity": {
+     "runs": 244,
+     "aio_present_rate": null,
+     "own_citation_rate": 16.4,
+     "own_target_hit_rate": 0.0,
+     "own_data_page_rate": 12.7,
+     "own_citation_share": 7.5,
+     "own_mention_rate": 2.9,
+     "own_avg_position": 1.4,
+     "brands": [
+      {
+       "brand": "theblock",
+       "label": "The Block",
+       "citation_rate": 16.4,
+       "citation_share": 7.5,
+       "mention_rate": 2.9
+      },
+      {
+       "brand": "defillama",
+       "label": "DefiLlama",
+       "citation_rate": 9.0,
+       "citation_share": 4.0,
+       "mention_rate": 4.1
+      },
+      {
+       "brand": "coinmarketcap",
+       "label": "CoinMarketCap",
+       "citation_rate": 7.0,
+       "citation_share": 3.3,
+       "mention_rate": 2.0
+      },
+      {
+       "brand": "coindesk",
+       "label": "CoinDesk",
+       "citation_rate": 6.1,
+       "citation_share": 2.8,
+       "mention_rate": 1.2
+      },
+      {
+       "brand": "dune",
+       "label": "Dune",
+       "citation_rate": 4.5,
+       "citation_share": 2.0,
+       "mention_rate": 1.6
+      },
+      {
+       "brand": "coingecko",
+       "label": "CoinGecko",
+       "citation_rate": 4.1,
+       "citation_share": 1.8,
+       "mention_rate": 0.8
+      },
+      {
+       "brand": "coinglass",
+       "label": "CoinGlass",
+       "citation_rate": 4.1,
+       "citation_share": 1.8,
+       "mention_rate": 0.4
+      },
+      {
+       "brand": "glassnode",
+       "label": "Glassnode",
+       "citation_rate": 3.3,
+       "citation_share": 1.5,
+       "mention_rate": 1.2
+      },
+      {
+       "brand": "yahoofinance",
+       "label": "Yahoo Finance",
+       "citation_rate": 1.6,
+       "citation_share": 0.7,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "bitcointreasuries",
+       "label": "BitcoinTreasuries",
+       "citation_rate": 1.2,
+       "citation_share": 0.6,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "cointelegraph",
+       "label": "Cointelegraph",
+       "citation_rate": 0.8,
+       "citation_share": 0.4,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "decrypt",
+       "label": "Decrypt",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "beincrypto",
+       "label": "BeInCrypto",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "kaiko",
+       "label": "Kaiko",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "artemis",
+       "label": "Artemis",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "farside",
+       "label": "Farside",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "sosovalue",
+       "label": "SoSoValue",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.0
+      },
+      {
+       "brand": "kucoin",
+       "label": "KuCoin News",
+       "citation_rate": 0.0,
+       "citation_share": 0.0,
+       "mention_rate": 0.4
+      }
+     ],
+     "top_domains": [
+      [
+       "www.theblock.co",
+       41
+      ],
+      [
+       "www.datawallet.com",
+       24
+      ],
+      [
+       "www.galaxy.com",
+       24
+      ],
+      [
+       "defillama.com",
+       22
+      ],
+      [
+       "coinmarketcap.com",
+       18
+      ],
+      [
+       "www.coindesk.com",
+       15
+      ],
+      [
+       "www.coinperps.com",
+       14
+      ],
+      [
+       "blockchainreporter.net",
+       13
+      ],
+      [
+       "castlelabs.io",
+       12
+      ],
+      [
+       "www.f1ow.com",
+       11
+      ],
+      [
+       "cryptobriefing.com",
+       11
+      ],
+      [
+       "dune.com",
+       11
+      ],
+      [
+       "www.coinglass.com",
+       10
+      ],
+      [
+       "www.coingecko.com",
+       9
+      ],
+      [
+       "app.rwa.xyz",
+       9
+      ]
+     ]
+    }
+   },
+   "topics": {
+    "alternative": {
+     "runs": 18,
+     "own_citation_rate": 5.6
+    },
+    "defi": {
+     "runs": 53,
+     "own_citation_rate": 11.3
+    },
+    "etfs": {
+     "runs": 45,
+     "own_citation_rate": 48.9
+    },
+    "markets": {
+     "runs": 44,
+     "own_citation_rate": 13.6
+    },
+    "nfts": {
+     "runs": 6,
+     "own_citation_rate": 0.0
+    },
+    "onchain": {
+     "runs": 70,
+     "own_citation_rate": 8.6
+    },
+    "stablecoins": {
+     "runs": 21,
+     "own_citation_rate": 0.0
+    },
+    "treasuries": {
+     "runs": 15,
+     "own_citation_rate": 33.3
+    }
+   },
+   "prompts": {
+    "etf-01": {
+     "perplexity": {
+      "own_cited": 2,
+      "of": 2,
+      "competitors": []
+     }
+    },
+    "etf-02": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "etf-03": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "etf-04": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinMarketCap"
+      ]
+     }
+    },
+    "etf-05": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "Yahoo Finance"
+      ]
+     }
+    },
+    "etf-06": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "etf-07": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": [
+       "CoinMarketCap"
+      ]
+     }
+    },
+    "tre-01": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": [
+       "BitcoinTreasuries"
+      ]
+     }
+    },
+    "tre-02": {
+     "perplexity": {
+      "own_cited": 1,
+      "of": 3,
+      "competitors": [
+       "Glassnode"
+      ]
+     }
+    },
+    "tre-03": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "Glassnode",
+       "DefiLlama"
+      ]
+     }
+    },
+    "tre-04": {
+     "perplexity": {
+      "own_cited": 1,
+      "of": 3,
+      "competitors": [
+       "CoinGecko",
+       "DefiLlama"
+      ]
+     }
+    },
+    "tre-05": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinMarketCap"
+      ]
+     }
+    },
+    "stb-01": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinGecko"
+      ]
+     }
+    },
+    "stb-02": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "DefiLlama",
+       "Dune"
+      ]
+     }
+    },
+    "stb-03": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "stb-04": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "stb-05": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "mkt-01": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinMarketCap",
+       "CoinGecko"
+      ]
+     }
+    },
+    "mkt-02": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinDesk",
+       "CoinMarketCap"
+      ]
+     }
+    },
+    "mkt-03": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinGlass"
+      ]
+     }
+    },
+    "mkt-04": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "mkt-05": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 2,
+      "competitors": [
+       "CoinGlass"
+      ]
+     }
+    },
+    "mkt-06": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "mkt-07": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "onc-01": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinGlass"
+      ]
+     }
+    },
+    "onc-02": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "onc-03": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "onc-04": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "onc-05": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "onc-06": {
+     "perplexity": {
+      "own_cited": 1,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "onc-07": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "onc-08": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "onc-09": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "DefiLlama"
+      ]
+     }
+    },
+    "onc-10": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": [
+       "CoinDesk",
+       "CoinMarketCap"
+      ]
+     }
+    },
+    "dfi-01": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "dfi-02": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": [
+       "CoinGecko"
+      ]
+     }
+    },
+    "dfi-03": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "dfi-04": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinDesk"
+      ]
+     }
+    },
+    "dfi-05": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "Dune"
+      ]
+     }
+    },
+    "dfi-06": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "dfi-07": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "DefiLlama"
+      ]
+     }
+    },
+    "nft-01": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "nft-02": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinGecko"
+      ]
+     }
+    },
+    "alt-01": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "alt-02": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinDesk"
+      ]
+     }
+    },
+    "alt-03": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "alt-04": {
+     "perplexity": {
+      "own_cited": 1,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "alt-05": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "alt-06": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "stb-06": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "stb-07": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "Dune"
+      ]
+     }
+    },
+    "etf-08": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "etf-09": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "etf-10": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     }
+    },
+    "etf-11": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "SoSoValue"
+      ]
+     }
+    },
+    "etf-12": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 1,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "etf-13": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "Yahoo Finance"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "CoinGlass",
+       "Glassnode"
+      ]
+     }
+    },
+    "etf-14": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 1,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "mkt-08": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinDesk"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 1,
+      "of": 1,
+      "competitors": [
+       "CoinMarketCap"
+      ]
+     }
+    },
+    "mkt-09": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "CoinGlass"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "CoinGlass"
+      ]
+     }
+    },
+    "mkt-10": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 1,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "mkt-11": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "CoinGlass"
+      ]
+     }
+    },
+    "mkt-12": {
+     "perplexity": {
+      "own_cited": 3,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 1,
+      "of": 1,
+      "competitors": [
+       "CoinGecko",
+       "CoinMarketCap"
+      ]
+     }
+    },
+    "mkt-13": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "Cointelegraph"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "CoinMarketCap"
+      ]
+     }
+    },
+    "onc-11": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "Glassnode"
+      ]
+     }
+    },
+    "onc-12": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 1,
+      "of": 1,
+      "competitors": [
+       "Glassnode"
+      ]
+     }
+    },
+    "onc-13": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "Glassnode"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "Glassnode"
+      ]
+     }
+    },
+    "onc-14": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "onc-15": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "onc-16": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "DefiLlama"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "DefiLlama"
+      ]
+     }
+    },
+    "onc-17": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "onc-18": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "DefiLlama"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "DefiLlama",
+       "Yahoo Finance"
+      ]
+     }
+    },
+    "onc-19": {
+     "perplexity": {
+      "own_cited": 1,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "onc-20": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "DefiLlama"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "DefiLlama",
+       "Yahoo Finance"
+      ]
+     }
+    },
+    "dfi-08": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "CoinGecko",
+       "DefiLlama"
+      ]
+     }
+    },
+    "dfi-09": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "DefiLlama",
+       "Yahoo Finance"
+      ]
+     }
+    },
+    "dfi-10": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "dfi-11": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "DefiLlama",
+       "KuCoin News"
+      ]
+     }
+    },
+    "dfi-12": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": []
+     }
+    },
+    "dfi-13": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "Dune"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "CoinMarketCap",
+       "Yahoo Finance"
+      ]
+     }
+    },
+    "dfi-14": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": [
+       "DefiLlama"
+      ]
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "CoinGecko",
+       "DefiLlama"
+      ]
+     }
+    },
+    "dfi-15": {
+     "perplexity": {
+      "own_cited": 0,
+      "of": 3,
+      "competitors": []
+     },
+     "google_aio": {
+      "own_cited": 0,
+      "of": 1,
+      "competitors": [
+       "CoinGecko",
+       "DefiLlama"
+      ]
+     }
+    }
+   },
+   "experiment": {
+    "name": "data-page-text-layer-v1",
+    "week0": null,
+    "groups": {
+     "treatment": {
+      "answers": 103,
+      "cited": 9.7,
+      "data_page": 9.7,
+      "target": 0.0
+     },
+     "control": {
+      "answers": 103,
+      "cited": 16.5,
+      "data_page": 10.7,
+      "target": 0.0
+     }
+    },
+    "pairs": [
+     {
+      "topic": "stablecoins",
+      "treatment": {
+       "page": "/data/stablecoins/usd-pegged",
+       "answers": 9,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/stablecoins/non-usd-pegged",
+       "answers": 9,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "etfs",
+      "treatment": {
+       "page": "/data/etfs/ethereum-etfs",
+       "answers": 9,
+       "cited": 33.3,
+       "data_page": 33.3,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/etfs/bitcoin-etf",
+       "answers": 8,
+       "cited": 100.0,
+       "data_page": 75.0,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "etfs",
+      "treatment": {
+       "page": "/data/etfs/xrp-etfs",
+       "answers": 11,
+       "cited": 36.4,
+       "data_page": 36.4,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/etfs/solana-etfs",
+       "answers": 11,
+       "cited": 36.4,
+       "data_page": 36.4,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "markets",
+      "treatment": {
+       "page": "/data/crypto-markets/spot",
+       "answers": 10,
+       "cited": 10.0,
+       "data_page": 10.0,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/crypto-markets/futures",
+       "answers": 10,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "markets",
+      "treatment": {
+       "page": "/data/crypto-markets/options",
+       "answers": 10,
+       "cited": 10.0,
+       "data_page": 10.0,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/crypto-markets/public-companies",
+       "answers": 11,
+       "cited": 36.4,
+       "data_page": 0.0,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "onchain",
+      "treatment": {
+       "page": "/data/on-chain-metrics/bitcoin",
+       "answers": 10,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/on-chain-metrics/ethereum",
+       "answers": 10,
+       "cited": 10.0,
+       "data_page": 10.0,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "onchain",
+      "treatment": {
+       "page": "/data/on-chain-metrics/base",
+       "answers": 11,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/on-chain-metrics/solana",
+       "answers": 11,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "onchain",
+      "treatment": {
+       "page": "/data/on-chain-metrics/avalanche",
+       "answers": 11,
+       "cited": 9.1,
+       "data_page": 9.1,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/on-chain-metrics/hyperliquid",
+       "answers": 11,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "defi",
+      "treatment": {
+       "page": "/data/decentralized-finance/cryptocurrency-lending",
+       "answers": 11,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/decentralized-finance/total-value-locked-tvl",
+       "answers": 11,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      }
+     },
+     {
+      "topic": "defi",
+      "treatment": {
+       "page": "/data/decentralized-finance/derivatives",
+       "answers": 11,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      },
+      "control": {
+       "page": "/data/decentralized-finance/real-world-assets",
+       "answers": 11,
+       "cited": 0.0,
+       "data_page": 0.0,
+       "target": 0.0
+      }
+     }
+    ]
+   }
   }
  ]
 }
